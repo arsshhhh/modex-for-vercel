@@ -1,0 +1,36 @@
+{
+  "info": {
+    "name": "Modex Frontend API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Shows",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/shows"
+      }
+    },
+    {
+      "name": "Get Show",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/shows/:id"
+      }
+    },
+    {
+      "name": "Create Show",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/shows"
+      }
+    },
+    {
+      "name": "Book Seats",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/shows/:id/book"
+      }
+    }
+  ]
+}
